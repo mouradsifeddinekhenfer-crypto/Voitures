@@ -1,0 +1,66 @@
+<section class="booking-form">
+            <h2 style="text-align: center; margin-bottom: 30px; color: #2c3e50;">Réservez votre voiture dès maintenant</h2>
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Date de prise en charge</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Date de restitution</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Type de voiture</label>
+                        <select required>
+                            <option value="">Choisissez votre véhicule</option>
+                            <option value="economique">Économique (Peugeot 208)</option>
+                            <option value="compact">Compacte (Renault Clio)</option>
+                            <option value="intermediaire">Intermédiaire (Volkswagen Golf)</option>
+                            <option value="premium">Premium (Mercedes Classe C)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre de conducteurs</label>
+                        <select>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                        </select>
+                    </div>
+                </div>
+                <div style="text-align: center;">
+                    <a href="tel:0551789895" class="btn">📞 Réserver par téléphone</a>
+                    <button type="submit" class="btn" style="background: #27ae60; margin-left: 20px;">✅ Confirmer réservation</button>
+                </div>
+            </form>
+        </section>
+
+        <footer>
+            <h3>Location de Voiture AB - Aéroport Houari Boumédiène Alger</h3>
+            <p>📍 Zone de livraison à la sortie des arrivées | 📞 0551 78 98 95 | 🌐 Disponible 24h/24</p>
+            <p style="margin-top: 15px; font-size: 0.9em;">© 2024 Location de Voiture AB. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Simple form handling
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Réservation envoyée ! Nous vous contactons au 0551 78 98 95 dans les plus brefs délais. 🙌');
+        });
+
+        // Smooth scrolling for better UX
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
